@@ -65,11 +65,8 @@ This project was presented at an IEEE International Conference and published in 
 
 Authors
 
-- Prachi Kulkarni
-- Dayand J
-- Prachi Bellure
-- Pratiksha
-- Vaishnavi
+ Prachi Kulkarni
+
 
 Acknowledgement
 
