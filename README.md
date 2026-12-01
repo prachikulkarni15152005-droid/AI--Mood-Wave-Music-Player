@@ -1,73 +1,131 @@
-AI Mood Wave Music Player 🎵
+# 🎵 AI Mood Wave Music Player
 
-Project Overview
+An AI-powered, emotion-aware music recommendation system that detects human emotions and recommends music based on the user's current mood.
 
-AI Mood Wave Music Player is an AI-based music recommendation system that detects the user's mood and suggests suitable songs based on their emotional state. The project aims to provide a personalized music experience by combining Artificial Intelligence and music recommendation techniques.
+## 📌 Project Overview
 
-Objective
+AI Mood Wave Music Player is an intelligent music recommendation application that combines Artificial Intelligence, Computer Vision, and Deep Learning to create a personalized music-listening experience.
 
-The main objective of this project is to develop an intelligent music player that can understand user emotions and recommend songs according to the detected mood, creating a more personalized and enjoyable listening experience.
+The system analyzes facial expressions to identify the user's emotional state and recommends suitable songs based on the detected mood.
 
-Features
+## 🎯 Project Objectives
 
-- 🎭 Mood-based music recommendation
-- 🤖 AI-based emotion detection
-- 🎵 Personalized song suggestions
-- 🖥️ User-friendly interface
-- 📂 Integrated music dataset
+- Develop an AI-based system for facial emotion detection.
+- Identify users' emotional states through facial expressions.
+- Recommend music according to detected emotions.
+- Create a personalized and interactive music experience.
 
-Technologies Used
+## ✨ Key Features
 
-- Python
-- Artificial Intelligence / Machine Learning
-- Computer Vision
-- OpenCV
-- Deep Learning
-- TensorFlow / Keras
-- NumPy
-- Pandas
-- Matplotlib
+- 🎭 **Emotion Detection:** Identifies emotions through facial expressions.
+- 🤖 **AI-Powered Recommendations:** Suggests music based on detected moods.
+- 🎵 **Personalized Music Experience:** Provides mood-based song recommendations.
+- 🖥️ **User-Friendly Interface:** Offers an interactive music player experience.
+- 📂 **Music Dataset Integration:** Connects detected emotions with suitable music selections.
 
-Project Structure
+## 🛠️ Technologies Used
 
-AI-Mood-Wave-Music-Player
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Artificial Intelligence | Machine Learning, Deep Learning |
+| Computer Vision | OpenCV |
+| Deep Learning Framework | TensorFlow / Keras |
+| Data Processing | NumPy, Pandas |
+| Data Visualization | Matplotlib |
+
+## ⚙️ How It Works
+
+1. **Face Detection:** The system captures the user's facial expression.
+2. **Emotion Recognition:** The AI model analyzes facial features and identifies the emotion.
+3. **Mood Classification:** The detected emotion is mapped to a corresponding mood.
+4. **Music Recommendation:** Suitable songs are selected based on the identified mood.
+5. **Music Playback:** The recommended music is presented to the user.
+
+## 📂 Project Structure
+
+```text
+AI--Mood-Wave-Music-Player/
 │
-├── Source_Code
-│   └── mini project.py
+├── diagram/
+│   └── block_diagram.png
+│
+├── output/
+│   └── Project output screenshots
+│
+├── source_code/
+│   └── Project source files
 │
 ├── README.md
-│
-└── requirements.txt
+├── .gitignore
+├── LICENSE
+├── requirement.txt
+├── mini_project_report.pdf
+├── ieee indetail paper.docx
+└── ieee published paper.pdf
+```
 
-How to Run the Project
+## 🚀 Installation and Execution
 
-1. Clone this repository:
+### 1. Clone the Repository
 
-git clone <repository-link>
+```bash
+git clone https://github.com/prachikulkarni15152005-droid/AI--Mood-Wave-Music-Player.git
+```
 
-2. Install the required libraries:
+### 2. Navigate to the Project Directory
 
-pip install -r requirements.txt
+```bash
+cd AI--Mood-Wave-Music-Player
+```
 
-3. Run the Python file:
+### 3. Install Dependencies
 
+```bash
+pip install -r requirement.txt
+```
+
+### 4. Run the Application
+
+Navigate to the `source_code` directory and execute the main Python file using:
+
+```bash
 python "mini project.py"
+```
 
-Applications
+*Note: Ensure that the required datasets and project files are available before running the application.*
+
+## 📸 Project Screenshots
+
+The `output/` directory contains screenshots demonstrating the application's output and emotion-based music recommendation functionality.
+
+## 🎓 Research and Publication
+
+This project was presented at **ICETCAI 2026**, held on April 24–25, 2026, at Guru Nanak Dev Engineering College, Bidar.
+
+The related journal publication is associated with **IJETCEAI**.
+
+Refer to the research paper and project documentation included in this repository for further details.
+
+## 🌍 Applications
 
 - Personalized music recommendation systems
 - Emotion-aware entertainment platforms
-- AI-based human-computer interaction
+- AI-powered human-computer interaction
+- Mood-based digital experiences
 
-Project Publication
+## 👩‍💻 Author
 
-This project was presented at an IEEE International Conference and published in an IEEE journal.
+**Prachi Kulkarni**
 
-Authors
+B.E. Artificial Intelligence and Machine Learning
 
- Prachi Kulkarni
+Guru Nanak Dev Engineering College, Bidar
 
+## 🙏 Acknowledgement
 
-Acknowledgement
+I sincerely thank my institution, project mentors, and everyone who supported and guided us throughout the development of this project.
 
-We thank our institution and project mentors for their guidance and support throughout the development of this project.
+---
+
+⭐ If you find this project interesting, consider giving this repository a star!
