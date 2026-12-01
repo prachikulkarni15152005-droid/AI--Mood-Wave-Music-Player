@@ -216,3 +216,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Jupyter and Python temporary files
+*.ipynb~
+*.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Model and dataset files (if generated locally)
+*.h5
+*.hdf5
+*.keras
